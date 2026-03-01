@@ -1,0 +1,22 @@
+# Report/docs (share PDF separately)
+report/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Intermediate results (final results in results/)
+benchmark_results.json
+comparison_results.json
+
+# Local scripts (not needed for review)
+run_*.py
+mock_vllm.py
+
+# Target repo has its own git
+target_repo/.git/

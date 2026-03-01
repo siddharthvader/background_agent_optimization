@@ -1,0 +1,29 @@
+{
+  "baseline": {
+    "mode": "baseline",
+    "total_gpu_seconds": 34.47146534919739,
+    "gpu_cost_usd": 0.010548268396854401,
+    "tasks_completed": 30,
+    "cost_per_task_usd": 0.00035160894656181336,
+    "total_tokens": 6000,
+    "tokens_per_second": 174.05700451720716,
+    "avg_latency_ms": 20658.264843622845
+  },
+  "optimized": {
+    "mode": "optimized",
+    "total_wall_seconds": 48.40261125564575,
+    "effective_gpu_seconds": 6.453681500752767,
+    "gpu_cost_usd": 0.001974826539230347,
+    "tasks_completed": 30,
+    "cost_per_task_usd": 6.582755130767823e-05,
+    "total_tokens": 6000,
+    "tokens_per_second": 123.96025429929983,
+    "avg_latency_ms": 8249.824746449789,
+    "avg_batch_size": 7.5,
+    "batch_count": 4,
+    "prefix_cache": {
+      "first_request_avg_ms": 7021.225452423096,
+      "cached_request_avg_ms": 8292.190239347261
+    }
+  }
+}

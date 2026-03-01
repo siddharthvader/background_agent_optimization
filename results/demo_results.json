@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "mode": "baseline",
+    "total_time_sec": 35.06,
+    "successful": 20,
+    "failed": 0,
+    "total_tokens": 4000,
+    "tokens_per_sec": 114.09,
+    "avg_latency_ms": 20709,
+    "p95_latency_ms": 34986,
+    "avg_batch_size": 1.0,
+    "unique_prefixes": 1
+  },
+  "optimized": {
+    "mode": "optimized",
+    "total_time_sec": 35.82,
+    "successful": 20,
+    "failed": 0,
+    "total_tokens": 4000,
+    "tokens_per_sec": 111.68,
+    "avg_latency_ms": 9747,
+    "p95_latency_ms": 13999,
+    "avg_batch_size": 6.67,
+    "unique_prefixes": 1
+  }
+}
